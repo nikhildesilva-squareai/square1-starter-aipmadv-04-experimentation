@@ -1,0 +1,36 @@
+metric_id,metric_name,definition,owner_team,data_source,update_frequency,baseline_value,target_value,metric_type
+MET-001,Daily Active Users,Count of unique users with >= 1 session per day,Growth,Event Stream,Daily,125000,150000,engagement
+MET-002,7-Day Retention,% of users returning within 7 days of signup,Growth,Data Warehouse,Weekly,0.42,0.5,retention
+MET-003,Conversion Rate,Signups / Landing Page Visits,Growth,Analytics Platform,Daily,0.032,0.045,conversion
+MET-004,Revenue Per User,Total revenue / MAU,Pricing,Billing System,Monthly,12.5,15.0,revenue
+MET-005,Average Order Value,Total order revenue / Number of orders,Payments,Transaction DB,Daily,47.8,55.0,revenue
+MET-006,Cart Abandonment Rate,Abandoned carts / Initiated checkouts,Payments,Event Stream,Daily,0.68,0.55,conversion
+MET-007,Search Success Rate,Searches with click / Total searches,Search AI,Search Logs,Daily,0.61,0.72,engagement
+MET-008,Click-Through Rate,Clicks / Impressions for recommendation module,Recommendations,Event Stream,Hourly,0.045,0.065,engagement
+MET-009,NPS Score,Net Promoter Score from in-app survey,Growth,Survey Platform,Quarterly,38,50,satisfaction
+MET-010,Time to First Value,Median seconds from signup to first key action,Onboarding,Event Stream,Daily,340,180,activation
+MET-011,Onboarding Completion Rate,Users completing onboarding / Signups,Onboarding,Analytics Platform,Daily,0.56,0.75,activation
+MET-012,Churn Rate (Monthly),Users lost / Starting MAU,Growth,Data Warehouse,Monthly,0.065,0.04,retention
+MET-013,Support Ticket Volume,Total support tickets per 1000 MAU,Trust & Safety,Support CRM,Weekly,18.5,12.0,operational
+MET-014,P95 API Latency,95th percentile response time in ms,Platform,APM Tool,Real-time,320,200,guardrail
+MET-015,Error Rate,5xx responses / Total API requests,Platform,APM Tool,Real-time,0.003,0.001,guardrail
+MET-016,Model Accuracy (Prod),Accuracy of primary ML model on live traffic,Recommendations,ML Pipeline,Daily,0.82,0.88,model_performance
+MET-017,False Positive Rate (Moderation),Legitimate content flagged / Total flagged,Trust & Safety,Moderation Logs,Daily,0.12,0.05,model_performance
+MET-018,Engagement Score,"Composite of sessions, actions, time per user",Content AI,Data Warehouse,Daily,6.2,8.0,engagement
+MET-019,Feature Adoption Rate,Users using new feature / Eligible users,Growth,Event Stream,Weekly,0.15,0.35,activation
+MET-020,Push Notification Open Rate,Opens / Notifications sent,Notifications,Messaging Platform,Daily,0.08,0.14,engagement
+MET-021,Email CTR,Clicks / Emails delivered,Notifications,Email Platform,Daily,0.025,0.04,engagement
+MET-022,Session Duration (Median),Median session length in seconds,Content AI,Analytics Platform,Daily,185,240,engagement
+MET-023,Cross-Sell Revenue Uplift,Additional revenue from recommended items,Recommendations,Transaction DB,Weekly,2.3,4.5,revenue
+MET-024,Activation Rate (Day 1),% of new users completing activation on signup day,Onboarding,Event Stream,Daily,0.28,0.45,activation
+MET-025,Payment Failure Rate,Failed payment attempts / Total attempts,Payments,Billing System,Daily,0.04,0.02,guardrail
+MET-026,Content Generation Latency,Median time for AI content generation in ms,Content AI,ML Pipeline,Real-time,1800,1200,guardrail
+MET-027,User Satisfaction (CSAT),Post-interaction satisfaction score (1-5),Trust & Safety,Survey Platform,Monthly,3.8,4.3,satisfaction
+MET-028,Recommendation Diversity Index,Shannon entropy of recommended categories,Recommendations,ML Pipeline,Daily,2.1,2.8,model_performance
+MET-029,Model Fairness Score,Max demographic parity gap across groups,Trust & Safety,ML Pipeline,Weekly,0.08,0.03,guardrail
+MET-030,Weekly Active Users,Unique users with >= 1 session in 7-day window,Growth,Data Warehouse,Weekly,310000,400000,engagement
+MET-031,Cost Per Inference,Cloud cost per ML inference call in USD,Platform,Cloud Billing,Daily,0.0023,0.0015,operational
+MET-032,Signup-to-Paid Conversion,Paid subscribers / Total signups (cohorted),Pricing,Billing System,Monthly,0.035,0.06,conversion
+MET-033,Hallucination Rate,AI outputs flagged as hallucinated / Total outputs,Content AI,Eval Pipeline,Daily,0.045,0.015,model_performance
+MET-034,Mean Time to Resolution,Avg hours from incident detection to resolution,Platform,Incident Tracker,Weekly,4.2,2.0,operational
+MET-035,Experiment Velocity,Experiments completed per team per quarter,Growth,Experiment Registry,Quarterly,3.5,8.0,operational

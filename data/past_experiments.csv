@@ -1,0 +1,41 @@
+experiment_id,team,hypothesis,primary_metric,sample_size,duration_days,p_value,effect_size,decision,launch_date,category
+EXP-2025-001,Recommendations,Dynamic pricing based on demand signals will increase ARPU,7_day_retention,310588,35,0.0097,-0.0167,Kill,2025-03-24,Model Change
+EXP-2025-002,Search AI,Showing social proof badges will increase conversion rate,latency_p95,116574,42,0.0337,-0.0265,Iterate,2025-01-18,Infrastructure
+EXP-2025-003,Search AI,Replacing rule-based content moderation with an LLM classifier will reduce false positives,time_to_value,401290,28,0.2658,-0.0433,Kill,2025-06-09,UX/UI
+EXP-2025-004,Recommendations,Adding explainability tooltips will improve user trust and engagement,support_ticket_volume,282137,14,0.1336,0.0026,Kill,2025-10-09,Notification
+EXP-2025-005,Recommendations,Showing social proof badges will increase conversion rate,7_day_retention,25025,21,0.1937,0.1108,Inconclusive,2025-06-19,Infrastructure
+EXP-2025-006,Recommendations,Embedding-based similar item recommendations will increase cross-sell revenue,nps_score,195081,28,0.2995,0.1193,Kill,2025-05-15,Pricing
+EXP-2025-007,Content AI,Personalized push notification timing will increase open rates,engagement_score,86669,42,0.2459,0.0772,Iterate,2025-10-21,Notification
+EXP-2025-008,Content AI,Contextual search suggestions will increase search-to-purchase rate,conversion_rate,121087,7,0.3463,0.0672,Inconclusive,2025-04-22,Personalization
+EXP-2025-009,Growth,Showing social proof badges will increase conversion rate,session_duration,208425,42,0.0944,-0.0315,Inconclusive,2025-12-11,Algorithm
+EXP-2025-010,Content AI,Offering a freemium AI tier will increase paid conversion rate,false_positive_rate,190790,21,0.0497,0.0913,Ship,2025-12-19,Algorithm
+EXP-2025-011,Notifications,Personalized push notification timing will increase open rates,latency_p95,313690,14,0.1732,0.0938,Iterate,2025-03-21,Notification
+EXP-2025-012,Growth,Switching to a transformer-based ranker will increase relevance scores,revenue_per_user,358412,28,0.209,0.0277,Kill,2025-09-28,Personalization
+EXP-2025-013,Recommendations,Using a multi-armed bandit for homepage layout will increase CTR,nps_score,267171,14,0.1034,-0.0436,Iterate,2025-12-24,Infrastructure
+EXP-2025-014,Notifications,Localized model fine-tuning will increase engagement in non-English markets,click_through_rate,315019,28,0.2135,-0.0448,Iterate,2025-09-25,Onboarding Flow
+EXP-2025-015,Search AI,Simplifying the checkout flow will reduce cart abandonment,7_day_retention,45907,42,0.04,0.0035,Ship,2025-04-02,UX/UI
+EXP-2025-016,Notifications,Using a multi-armed bandit for homepage layout will increase CTR,latency_p95,112043,21,0.2683,-0.0505,Kill,2025-09-06,Infrastructure
+EXP-2025-017,Growth,Dynamic pricing based on demand signals will increase ARPU,engagement_score,118806,14,0.3483,0.0695,Kill,2025-09-15,Personalization
+EXP-2025-018,Search AI,Adding explainability tooltips will improve user trust and engagement,engagement_score,36337,7,0.2063,-0.0271,Iterate,2025-01-03,Personalization
+EXP-2025-019,Recommendations,Replacing rule-based content moderation with an LLM classifier will reduce false positives,session_duration,128400,42,0.1804,-0.016,Kill,2025-04-18,Notification
+EXP-2025-020,Pricing,Real-time anomaly detection alerts will reduce mean time to resolution,conversion_rate,354036,14,0.0339,0.0716,Ship,2025-07-14,Model Change
+EXP-2025-021,Growth,Showing social proof badges will increase conversion rate,support_ticket_volume,74495,35,0.2551,0.1041,Iterate,2025-04-07,Algorithm
+EXP-2025-022,Content AI,A/B testing the onboarding email sequence will increase activation rate,revenue_per_user,27522,7,0.1625,0.1211,Iterate,2025-08-26,UX/UI
+EXP-2025-023,Pricing,Personalized push notification timing will increase open rates,false_positive_rate,2130,35,0.059,0.0317,Iterate,2025-07-02,Infrastructure
+EXP-2025-024,Payments,Switching from batch to streaming inference will improve user satisfaction,task_completion_rate,100561,28,0.1006,0.0802,Inconclusive,2025-09-22,Pricing
+EXP-2025-025,Search AI,Adding explainability tooltips will improve user trust and engagement,session_duration,264638,14,0.2031,0.0447,Inconclusive,2025-06-02,Model Change
+EXP-2025-026,Notifications,Simplifying the checkout flow will reduce cart abandonment,false_positive_rate,63855,21,0.029,-0.0373,Iterate,2025-02-22,Model Change
+EXP-2025-027,Platform,Contextual search suggestions will increase search-to-purchase rate,engagement_score,140258,35,0.0296,0.0712,Ship,2025-05-07,Algorithm
+EXP-2025-028,Content AI,Pre-filling forms with AI predictions will reduce drop-off rate,revenue_per_user,39409,21,0.1606,0.1337,Iterate,2025-01-15,Infrastructure
+EXP-2025-029,Onboarding,Personalized push notification timing will increase open rates,support_ticket_volume,438122,28,0.3267,0.1226,Iterate,2025-06-10,Model Change
+EXP-2025-030,Notifications,Dynamic pricing based on demand signals will increase ARPU,task_completion_rate,143788,28,0.1055,0.0726,Iterate,2025-05-04,Pricing
+EXP-2025-031,Trust & Safety,Using a multi-armed bandit for homepage layout will increase CTR,conversion_rate,49390,35,0.0721,0.0659,Kill,2025-09-16,Infrastructure
+EXP-2025-032,Search AI,Real-time anomaly detection alerts will reduce mean time to resolution,latency_p95,295076,7,0.0022,0.0974,Ship,2025-03-24,UX/UI
+EXP-2025-033,Recommendations,Embedding-based similar item recommendations will increase cross-sell revenue,task_completion_rate,226332,14,0.3308,0.0789,Iterate,2025-09-02,Model Change
+EXP-2025-034,Content AI,Simplifying the checkout flow will reduce cart abandonment,revenue_per_user,186429,35,0.1283,0.1346,Iterate,2025-06-07,Algorithm
+EXP-2025-035,Pricing,Personalized push notification timing will increase open rates,search_success_rate,411195,35,0.3027,0.1445,Iterate,2025-07-01,Pricing
+EXP-2025-036,Content AI,Switching from batch to streaming inference will improve user satisfaction,engagement_score,105633,42,0.0566,0.0813,Kill,2025-01-28,Personalization
+EXP-2025-037,Content AI,Showing social proof badges will increase conversion rate,false_positive_rate,173103,28,0.2874,0.1204,Iterate,2025-01-22,UX/UI
+EXP-2025-038,Content AI,Switching to a transformer-based ranker will increase relevance scores,revenue_per_user,460820,28,0.1235,0.0372,Inconclusive,2025-09-11,Algorithm
+EXP-2025-039,Platform,Embedding-based similar item recommendations will increase cross-sell revenue,search_success_rate,229796,14,0.3369,-0.0189,Iterate,2025-10-14,Notification
+EXP-2025-040,Platform,A/B testing the onboarding email sequence will increase activation rate,time_to_value,191956,35,0.0673,-0.0698,Kill,2025-01-17,UX/UI
